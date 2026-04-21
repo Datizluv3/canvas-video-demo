@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Video and Canvas Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px; /* Tạo khoảng cách giữa video và canvas */
+        }
+        video, canvas {
+            border: 2px solid #333;
+            background-color: #000;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Demo: Video & Canvas</h2>
+    <div class="container">
+        <video id="myVideo" width="480" height="270" controls muted>
+            <source src="sample.mp4" type="video/mp4">
+            Trình duyệt của bạn không hỗ trợ thẻ video.
+        </video>
+
+        <canvas id="myCanvas" width="480" height="270"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
